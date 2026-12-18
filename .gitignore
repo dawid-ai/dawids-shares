@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+input/
+results/
+*.xlsx
+*.csv
+*.zip
+*.pdf
+audit.json
+report.html
+.DS_Store

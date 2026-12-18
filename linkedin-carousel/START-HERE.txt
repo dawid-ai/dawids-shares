@@ -1,0 +1,22 @@
+﻿MAKE YOUR LINKEDIN CAROUSEL
+
+1. On desktop, visit https://www.linkedin.com/analytics/creator/content/ and export your personal analytics to Excel. Choose a date range with some activity. This kit reads the English workbook format.
+2. Unzip this kit. Next to audit.py, make a folder called input. Put the original AggregateAnalytics_ Excel file inside it.
+3. Open a terminal in the folder containing audit.py. Use Python 3.10 or newer. On Windows use py instead of python if needed. On macOS or Linux try python3.
+4. Run these commands, replacing the example name, title and color.
+
+python -m pip install -r requirements.txt
+python audit.py input --brand "Your Name" --accent "#45E5FF" --headline "My year on LinkedIn"
+
+5. In results, open carousel.pdf. slides.zip contains 2160 x 2700 PNGs. report.html and audit.json are for your own checks. Review everything you intend to post. Running again replaces the results. Save variants with --out blue or another folder name.
+
+Use a light accent color on the dark background. Short titles and names work best. The kit builds slides from available metrics, so the number of pages can vary.
+
+Optional extras
+- Add consecutive monthly workbooks within the broad range and rerun. Don't include duplicate or overlapping months. Keep one account per input folder.
+- For an inbox slide, add your own official messages.csv and append --owner "Your Exact Name" to the second command. This reads private messages locally. The name must match the FROM column. The generated inbox slide shows aggregate counts only.
+- Open the kit with a coding assistant if you want further customization. Give it only a reviewed copy of audit.json and the instructions in a separate workspace. Leave private inputs outside. No AI account is required for the starter carousel.
+
+Example prompt
+
+Use my reviewed audit.json to personalize my carousel. Find one surprising comparison and one caveat. Show me three possible cover lines before you edit the slides. Use my colors and name. Keep my numbers exact and never invent anecdotes. Make sure each slide is legible on a phone.
