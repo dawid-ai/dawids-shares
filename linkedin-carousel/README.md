@@ -1,6 +1,6 @@
-﻿# LinkedIn Carousel Kit
+# LinkedIn Carousel Kit
 
-[**Download v1.0.0 (ZIP)**](https://github.com/dawid-ai/dawids-shares/releases/download/linkedin-carousel-v1.0.0/LinkedIn-audit-kit.zip) · [Quick start](START-HERE.txt)
+[**Download v1.1.0 (ZIP)**](https://github.com/dawid-ai/dawids-shares/releases/download/linkedin-carousel-v1.1.0/LinkedIn-audit-kit.zip) · [Quick start](START-HERE.txt)
 
 ![Example carousel with four slides generated from synthetic data](preview.jpg)
 
@@ -18,6 +18,10 @@ python audit.py input --brand "Your Name" --accent "#45E5FF" --headline "My year
 On Windows you can use `py` in place of `python`. On macOS and Linux try `python3`. Use a virtual environment if your installation requires one.
 
 Open `results/carousel.pdf`. The file `results/slides.zip` contains separate 2160 × 2700 images. Check `results/report.html` and `results/audit.json` for the underlying numbers. Use `--out another-folder` to keep a second version.
+
+## Build from your own findings
+
+The starter generator works without AI. For a custom carousel, give your agent the instructions and reviewed data in a separate workspace. The [blank canvas helper](deck.py) accepts any sequence of images or hand-built layouts and exports a PDF and individual PNGs. Your findings determine the story, charts, branding and number of pages.
 
 ## Optional features
 

@@ -1,4 +1,4 @@
-﻿MAKE YOUR LINKEDIN CAROUSEL
+MAKE YOUR LINKEDIN CAROUSEL
 
 1. On desktop, visit https://www.linkedin.com/analytics/creator/content/ and export your personal analytics to Excel. Choose a date range with some activity. This kit reads the English workbook format.
 2. Unzip this kit. Next to audit.py, make a folder called input. Put the original AggregateAnalytics_ Excel file inside it.
@@ -17,6 +17,9 @@ Optional extras
 - For an inbox slide, add your own official messages.csv and append --owner "Your Exact Name" to the second command. This reads private messages locally. The name must match the FROM column. The generated inbox slide shows aggregate counts only.
 - Open the kit with a coding assistant if you want further customization. Give it only a reviewed copy of audit.json and the instructions in a separate workspace. Leave private inputs outside. No AI account is required for the starter carousel.
 
+Custom agent workflow
+The standard command gives you a ready-made starter deck. Your agent can instead start with blank pages using deck.py. The agent can choose any findings, format, number of pages or visual style. The template includes no example story or personal data.
+
 Example prompt
 
-Use my reviewed audit.json to personalize my carousel. Find one surprising comparison and one caveat. Show me three possible cover lines before you edit the slides. Use my colors and name. Keep my numbers exact and never invent anecdotes. Make sure each slide is legible on a phone.
+Explore my reviewed data and make a carousel around what you discover. Choose the structure and design that suit my audience. Use my branding if supplied. Verify the numbers and keep personal information private.
